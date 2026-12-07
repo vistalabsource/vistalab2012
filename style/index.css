@@ -32,3 +32,11 @@ img {
     font-family: serif;
 
 }
+
+.links {
+    border: 1px solid skyblue;
+    display: flex;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 1rem;
+}
