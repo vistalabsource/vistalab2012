@@ -1,3 +1,7 @@
+:root {
+    --display-size: 720px;
+}
+
 *, *::before, *::after {
     box-sizing: inherit;
 }
@@ -8,4 +12,8 @@
     max-width: 760px;
     margin: 0 auto;
     padding: 1rem;
+}
+
+hr {
+    max-width: var(--display-size);
 }
