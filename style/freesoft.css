@@ -1,5 +1,21 @@
 :root {
     --display-size: 720px;
+    color-scheme: light dark;
+    --bg: light-dark(aquamarine, black);
+    --links: light-dark(blue, yellow);
+}
+
+body {
+    background-color: var(--bg);
+    text-align: center;
+    margin: 0;
+    padding: 1rem;
+    box-sizing: border-box;
+    overflow-wrap: anywhere;
+}
+
+a {
+    color: var(--links);
 }
 
 *, *::before, *::after {

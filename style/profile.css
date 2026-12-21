@@ -1,11 +1,22 @@
-﻿* {
+﻿:root {
+    color-scheme: light dark;
+    --bg: light-dark(aquamarine, black);
+    --links: light-dark(blue, yellow);
+    --profile: light-dark(red, pink);
+}
+
+* {
     box-sizing: border-box;
 }
 
+a {
+    color: var(--links);
+}
+
 body {
+    background-color: var(--bg);
     margin: 0;
     padding: 1rem;
-    background-color: aquamarine;
     text-align: center;
     overflow-wrap: anywhere;
 }
@@ -24,7 +35,7 @@ h1, h2 {
     width: min(100%, 48rem);
     margin: 0 auto;
     padding: 0.75rem 1rem;
-    border: 1px solid black;
+    border: 1px solid var(--profile);
     text-align: left;
 }
 

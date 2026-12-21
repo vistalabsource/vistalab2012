@@ -1,5 +1,28 @@
+:root {
+    color-scheme: light dark;
+    --bg: light-dark(aquamarine, black);
+    --links: light-dark(blue, yellow);
+}
+
 *, *::before, *::after {
     box-sizing: inherit;
+}
+
+#omikuji-result {
+    color: var(--omikuji-text);
+}
+
+body {
+    background-color: var(--bg);
+    text-align: center;
+    margin: 0;
+    padding: 1rem;
+    box-sizing: border-box;
+    overflow-wrap: anywhere;
+}
+
+a {
+    color: var(--links);
 }
 
 #menu {
@@ -25,6 +48,7 @@ img {
 }
 
 #omikuji-result {
+    color: black;
     border: 2px solid red;
     background-color: azure;
     padding-right: 10px;
